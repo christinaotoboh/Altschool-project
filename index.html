@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AltSchool Project - Christiana Otoboh</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        h1 { font-size: 3rem; margin-bottom: 10px; }
+        h2 { font-size: 1.8rem; margin-bottom: 20px; color: #ffdd57; }
+        p  { font-size: 1.2rem; max-width: 600px; line-height: 1.6; }
+        #ip { margin-top: 20px; font-weight: bold; color: #00ffcc; font-size: 1.8rem }
+        footer { position: absolute; bottom: 10px; font-size: 0.9rem; opacity: 0.8; }
+    </style>
+</head>
+<body>
+    <h1>Hello, I'm Christiana Otoboh</h1>
+    <h2> This is my second semester AltSchool Project</h2>
+    <p>
+        Welcome to my deployed nginx webserver running on an AWS EC2 instance behind an Application Load Balancer.  
+        This html page shows the public IP of the ec2 it is currently being served from. 
+        This project  is part of my journey in learning cloud computing, DevOps, and automation with Ansible.
+    </p>
+    <div id="ip">
+         Served from Public IP: {{ ansible_host }} <br>
+        Hostname: {{ inventory_hostname }}
+index.html.j2    </div>
+    <footer>© 2025 Christiana Otoboh - AltSchool Cloud Engineering Project</footer>
+</body>
+</html>
+
